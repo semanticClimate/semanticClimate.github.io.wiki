@@ -17,6 +17,8 @@
 
 ### To Do
 
+* Need to incorporate this content: https://github.com/petermr/semanticClimate/blob/a25a47b0aa1d0037daafe7cb496050ded5e0ccaa/ipcc/ar6/OA_WEEK_2022.md
+* Need artwork from (Earth background image) from Hunt Hackathon in Sept - Gita
 * Clearly write out policy about how content is organised as part of a Writing Style Guide
 * Need Code of Conduct - borrow from Turing Way or COPIM
 * Need Data privacy statement, etc
