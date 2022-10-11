@@ -13,7 +13,7 @@
 
 * Kanban board - https://github.com/orgs/semanticClimate/projects/1
 * Info page - https://semanticclimate.github.io/FormatsForFuture/
-* Sign up page (Event Brite) - 
+* Sign up page (Event Brite) - https://www.eventbrite.de/e/formats-for-future-liberating-and-semantify-ipcc-reports-tickets-439057261087
 
 ### To Do
 
