@@ -8,6 +8,10 @@
 * Video - Video explaining how the hackathon works: Post-Hackthon Pitch to SDG Accelerator (12 min.): https://youtu.be/0MGXic-uEQY
 * Slides - Climate Knwoledge Hunt Sept 22 - https://github.com/petermr/semanticClimate/blob/main/outreach/climate_knowledge_hunt_hackathon/climate_knowledge_hunt_hackathon_v4.pptx
 * Code repo - https://github.com/petermr/semanticClimate
+
+### FFF Hackathon description:
+
+`Invitation to participate in a hackathon to work in small teams asynchronously to run and document an existing Wikidata annotation workflow with the goal of producing dictionaries for each IPPC report chapter.`
  
 ### OA Week 
 
@@ -32,4 +36,11 @@
 * Zenodo Community - 
 * Content publishing catalog (things that semanticClimate make) - Zotero and Zenodo would do
 * Need an acknowledgemenst area - look at how The Turing Way project does things
+
+## Information
+
+Short description of FFF Hackathon:
+
+Invitation to participate in a hackathon to work in small teams asynchronously to run and document an existing Wikidata annotation workflow with the goal of producing dictionaries for each IPPC report chapter.
+
 
